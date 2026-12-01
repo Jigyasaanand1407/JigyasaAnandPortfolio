@@ -17,7 +17,7 @@ export const ProjectDataInfo = [
     technology: "Web UI UX Design",
     description:
       "A comprehensive digital healthcare platform that empowers patients to find specialists, book teleconsultations, and manage medical records seamlessly. By prioritizing an intuitive, accessible interface, the design minimizes user friction and unifies the fragmented healthcare journey into one unified app.",
-    openLink: "/projects/healthcare",
+    openLink: "/projects/ekaaya",
   },
   {
     date: "Aug 31, 2026",
@@ -26,7 +26,7 @@ export const ProjectDataInfo = [
     technology: "Web UI UX Design",
     description:
       "An assessment and requirements definition project to modernize a legacy HR intranet and task management system. The initiative identifies critical functionality gaps in task scheduling, permissions management, resource organization, and communication to guide the implementation of a new, improved system.",
-    openLink: "View Details",
+    openLink: "/projects/kph",
   },
   {
     date: "Aug 31, 2026",
@@ -35,7 +35,7 @@ export const ProjectDataInfo = [
     technology: "Web and Mobile, UI UX Design and Development with React",
     description:
       "A unified booking ecosystem that allows users to discover, schedule, and manage professional photographers seamlessly across web, mobile, and smartwatch platforms. The application delivers real-time availability, instant notifications, and a frictionless scheduling experience on any device.",
-    openLink: "View Details",
+    openLink: "/projects/cheezooweb",
   },
   {
     date: "Aug 31, 2026",
@@ -44,7 +44,7 @@ export const ProjectDataInfo = [
     technology: "Web UI UX Design and Development with React",
     description:
       "A complete end-to-end redesign of the user journey for an India-based digital signature platform. The revamped workflow significantly reduces user friction, streamlines document processing, and ensures a secure, compliant, and intuitive signing experience for both individual and enterprise users.",
-    openLink: "View Details",
+    openLink: "/projects/pantasign",
   },
   {
     date: "Aug 31, 2026",
@@ -53,7 +53,7 @@ export const ProjectDataInfo = [
     technology: "Logo Design",
     description:
       "A comprehensive digital healthcare platform that empowers patients to find specialists, book teleconsultations, and manage medical records seamlessly. By prioritizing an intuitive, accessible interface, the design minimizes user friction and unifies the fragmented healthcare journey into one unified app.",
-    openLink: "/projects/healthcare",
+    openLink: "/projects/travelpowerLogo",
   },
     {
     date: "Aug 31, 2026",
@@ -61,8 +61,8 @@ export const ProjectDataInfo = [
     imgUrl: DesignSystem,
     technology: "UI UX Design",
     description:
-      "A comprehensive digital healthcare platform that empowers patients to find specialists, book teleconsultations, and manage medical records seamlessly. By prioritizing an intuitive, accessible interface, the design minimizes user friction and unifies the fragmented healthcare journey into one unified app.",
-    openLink: "/projects/healthcare",
+      "A comprehensive component library and design system built to ensure visual consistency and accelerate development workflows. By standardizing UI elements and interaction patterns, it bridges the gap between design and engineering, empowering teams to build accessible, cohesive products at scale.",
+    openLink: "/projects/designsystem",
   },
   {
     date: "Aug 31, 2026",
@@ -71,7 +71,7 @@ export const ProjectDataInfo = [
     technology: "Web UI UX Design and Development with React",
     description:
       "A complete end-to-end redesign of the user journey for an India-based digital signature platform. The revamped workflow significantly reduces user friction, streamlines document processing, and ensures a secure, compliant, and intuitive signing experience for both individual and enterprise users.",
-    openLink: "View Details",
+    openLink: "/projects/denora",
   },
   {
     date: "Aug 31, 2026",
@@ -89,7 +89,7 @@ export const ProjectDataInfo = [
     technology: "Web UI UX Design",
     description:
       "A complete end-to-end redesign of the user journey for an India-based digital signature platform. The revamped workflow significantly reduces user friction, streamlines document processing, and ensures a secure, compliant, and intuitive signing experience for both individual and enterprise users.",
-    openLink: "View Details",
+    openLink: "/projects/",
   },
   {
     date: "Aug 31, 2026",
@@ -98,7 +98,7 @@ export const ProjectDataInfo = [
     technology: "Web UI UX Design and Development with React",
     description:
       "A complete end-to-end redesign of the user journey for an India-based digital signature platform. The revamped workflow significantly reduces user friction, streamlines document processing, and ensures a secure, compliant, and intuitive signing experience for both individual and enterprise users.",
-    openLink: "View Details",
+    openLink: "/projects/travelpower",
   },
   
 

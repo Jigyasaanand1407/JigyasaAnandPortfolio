@@ -14,7 +14,7 @@ $text-secondary:  #a1a1aa;
 $text-muted:      #71717a;
 
 @mixin container {
-  max-width: $container-width;
+  // max-width: $container-width;
   margin-inline: auto;
   padding-inline: 1.25rem;
 
@@ -41,6 +41,24 @@ $text-muted:      #71717a;
     --accent-soft: rgba(255, 255, 255, 0.08);
     --accent-text: #e4e4e7;
     --accent-border: rgba(255, 255, 255, 0.24);
+  }
+  &.theme-denora {
+    --accent: #65b32e;
+    --accent-soft: rgba(101, 179, 46, 0.14);
+    --accent-text: #86efac;
+    --accent-border: rgba(101, 179, 46, 0.35);
+  }
+  &.theme-pantasign {
+    --accent: #16a34a;
+    --accent-soft: rgba(22, 163, 74, 0.14);
+    --accent-text: #86efac;
+    --accent-border: rgba(22, 163, 74, 0.35);
+  }
+  &.theme-travelpower {
+    --accent: #2563eb;
+    --accent-soft: rgba(37, 99, 235, 0.14);
+    --accent-text: #93c5fd;
+    --accent-border: rgba(249, 115, 22, 0.35);
   }
 }
 
@@ -334,7 +352,7 @@ $text-muted:      #71717a;
   img {
     width: 100%;
     height: 100%;
-    object-fit: cover;
+    // object-fit: cover;
   }
 
   &__empty {

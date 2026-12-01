@@ -1,5 +1,5 @@
 import React from 'react';
-import CaseStudyLayout from '../../pages/CaseStudyLayout/CaseStudyLayout';
+import CaseStudyLayout from '../CaseStudyLayout/CaseStudyLayout';
 import visual1 from '../../assets/Multi-Doctor-Smart-Calendar.svg'
 import visual2 from '../../assets/patient-profile.svg'
 import visual3 from '../../assets/Practice-dashboard.svg'

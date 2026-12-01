@@ -46,7 +46,7 @@ export const projectData = [
     bgClasstag: "badge-blue",
     bgClassImg: "card-blue",
     link: "/projects/designsystem",
-  },
+  },   
   {
     badge: "Web, Mobile & Wearable Dev",
     title: "Cross-Platform Photographer Booking",
@@ -56,7 +56,7 @@ export const projectData = [
     hoverImage: card4hover,
     bgClassContent: "card-grey",
     bgClassImg: "card-grey",
-    link: "/projects/ekaaya",
+    link: "/projects/cheezooweb",
   },
   {
     badge: "UI/UX Design / Workflow Optimization",
@@ -68,6 +68,6 @@ export const projectData = [
     bgClassContent: "card-green",
     bgClasstag: "badge-green",
     bgClassImg: "card-green",
-    link: "/projects/cheezooweb",
+    link: "/projects/pantasign",
   },
 ];

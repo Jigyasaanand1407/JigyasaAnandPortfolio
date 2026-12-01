@@ -108,14 +108,27 @@ const DesignSystemCaseStudy = lazy(
   () => import("../DesignSystemCaseStudy/DesignSystemCaseStudy"),
 );
 const EkaayaCaseStudy = lazy(
-  () => import("../../components/EkaayaCaseStudy/EkaayaCaseStudy"),
+  () => import("../EkaayaCaseStudy/EkaayaCaseStudy"),
 );
 const CheezooWebCaseStudy = lazy(
-  () => import("../../components/CheezooWebCaseStudy/CheezooWebCaseStudy"),
+  () => import("../CheezooWebCaseStudy/CheezooWebCaseStudy"),
 );
 const CheezooMobileCaseStudy = lazy(
-  () => import("../../components/CheezooMobileCaseStudy/CheezooMobileCaseStudy"),
+  () => import("../CheezooMobileCaseStudy/CheezooMobileCaseStudy"),
 );
+const DeNoraCaseStudy = lazy(
+  () => import("../DeNoraCaseStudy/DeNoraCaseStudy"),
+);
+const PantasignCaseStudy = lazy(
+  () => import("../PantasignCaseStudy/PantasignCaseStudy"),
+);
+const TravelPowerCaseStudy = lazy(
+  () => import("../TravelPowerCaseStudy/TravelPowerCaseStudy")
+);
+const TravelPowerLogoCaseStudy = lazy(
+  () => import("../TravelPowerLogoCaseStudy/TravelPowerLogoCaseStudy")
+);
+
 const caseStudies = {
   healthcare: {
     title: "Patient-First Healthcare",
@@ -140,6 +153,22 @@ const caseStudies = {
   cheezoomobile: {
     title: "Checkout Experience",
     Component: CheezooMobileCaseStudy,
+  },
+  denora: {
+    title: "De Nora",
+    Component: DeNoraCaseStudy,
+  },
+  pantasign: {
+    title: "Pantasign",
+    Component: PantasignCaseStudy,
+  },
+  travelpower: {
+    title: "Travel Power",
+    Component: TravelPowerCaseStudy,
+  },
+  travelpowerLogo: {
+    title: "Travel Power Brand Identity",
+    Component: TravelPowerLogoCaseStudy,
   },
 };
 

@@ -1,5 +1,5 @@
 import React from 'react';
-import CaseStudyLayout from '../../pages/CaseStudyLayout/CaseStudyLayout';
+import CaseStudyLayout from '../CaseStudyLayout/CaseStudyLayout';
 import visual1 from '../../assets/Multi-Doctor-Smart-Calendar.svg'
 
 const CHEEZOO_MOBILE_DATA = {

@@ -9,10 +9,6 @@ export default function CaseStudyLayout({ data }) {
       {/* Top Breadcrumb / Back Navigation */}
       <div className="kph-topbar">
         <div className="kph-container kph-topbar__inner px-0">
-          <Link to="/projects" className="kph-back-link">
-            <ArrowLeft size={16} />
-            <span>Back to Projects</span>
-          </Link>
           <span className="kph-topbar__tag">{data.category}</span>
         </div>
       </div>
@@ -227,7 +223,7 @@ export default function CaseStudyLayout({ data }) {
           </div>
 
           {/* Next Case Study Navigation */}
-          <div className="kph-next-project">
+          {/* <div className="kph-next-project">
             <div>
               <span className="kph-label">Next Case Study</span>
               <h3 className="kph-next-project__title">{data.nextProject.title}</h3>
@@ -236,7 +232,7 @@ export default function CaseStudyLayout({ data }) {
               <span>View Case Study</span>
               <ArrowRight size={18} />
             </Link>
-          </div>
+          </div> */}
         </div>
       </footer>
     </article>

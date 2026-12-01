@@ -1,5 +1,5 @@
 import React from 'react';
-import CaseStudyLayout from '../../pages/CaseStudyLayout/CaseStudyLayout';
+import CaseStudyLayout from '../CaseStudyLayout/CaseStudyLayout';
 
 const CHEEZOO_WEB_DATA = {
   theme: 'cheezoo',
