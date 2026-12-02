@@ -1,5 +1,9 @@
 import React from 'react';
 import CaseStudyLayout from '../CaseStudyLayout/CaseStudyLayout';
+import cheezoo1 from '../../assets/cheezoo-1.svg'
+import cheezoo2 from '../../assets/cheezoo-2.svg'
+import cheezoo3 from '../../assets/cheezoo-3.svg'
+import cheezoo4 from '../../assets/cheezoo-4.svg'
 
 const CHEEZOO_WEB_DATA = {
   theme: 'cheezoo',
@@ -55,12 +59,12 @@ const CHEEZOO_WEB_DATA = {
       {
         title: 'Tiered Package Discovery & Checkout',
         notes: 'Structured photographer profiles around standardized Silver, Gold, and Platinum tiers with clear hours, edited photo counts, coupon support, and Stripe checkout.',
-        image: null,
+        image: cheezoo1,
       },
       {
         title: 'Multi-Day Shot-List & Event Workspace',
         notes: 'Built a collaborative timeline where hosts, coordinators, and photographers import ceremony templates, pin venue maps, and track local weather forecasts.',
-        image: null,
+        image: cheezoo2,
       },
     ],
     usabilityFindings: [
@@ -87,12 +91,12 @@ const CHEEZOO_WEB_DATA = {
       {
         title: 'Ceremony-Categorized Gallery & Consent Hub',
         description: 'Organizes delivered photos by event segment with one-click favoriting, third-party share consent toggles, and direct print ordering.',
-        image: null,
+        image: cheezoo3,
       },
       {
         title: 'Photographer Studio & Stripe KYC Portal',
         description: 'Equips creators with government ID verification, weekly/date-specific availability calendars, custom package builders, and payout tracking.',
-        image: null,
+        image: cheezoo4,
       },
     ],
     accessibility: [

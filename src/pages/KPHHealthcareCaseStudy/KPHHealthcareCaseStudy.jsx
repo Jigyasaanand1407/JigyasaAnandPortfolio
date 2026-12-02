@@ -209,7 +209,7 @@ export default function KPHHealthcareCaseStudy() {
     <div className="kph-cs-root">
       {/* Section 1: Hero */}
       <section id="kph-overview" className="kph-hero">
-        <div className="kph-container kph-hero__grid">
+        <div className="container-fluid px-5 kph-hero__grid">
           <div>
             <div className="kph-hero__badge">
               <ShieldCheck size={14} />
@@ -401,7 +401,7 @@ export default function KPHHealthcareCaseStudy() {
 
       {/* Section 2: Problem Statement */}
       <section id="kph-problem" className="kph-section">
-        <div className="kph-container">
+        <div className="container-fluid px-5">
           <div className="kph-section__head">
             <div className="kph-kicker">01 / PROBLEM & STRATEGY</div>
             <h2>Solving Operational Bottlenecks Across Pharmacy Networks</h2>
@@ -481,7 +481,7 @@ export default function KPHHealthcareCaseStudy() {
 
       {/* Section 3: Design Journey */}
       <section id="kph-journey" className="kph-section">
-        <div className="kph-container">
+        <div className="container-fluid px-5">
           <div className="kph-section__head">
             <div className="kph-kicker">02 / PROCESS</div>
             <h2>Breaking Down the KPH Design Journey</h2>
@@ -513,7 +513,7 @@ export default function KPHHealthcareCaseStudy() {
 
       {/* Section 4: Design System */}
       <section id="kph-system" className="kph-section">
-        <div className="kph-container">
+        <div className="container-fluid px-5">
           <div className="kph-section__head">
             <div className="kph-kicker">03 / DESIGN SYSTEM</div>
             <h2>Built for High-Density Scannability & Dual-Theme Parity</h2>
@@ -617,7 +617,7 @@ export default function KPHHealthcareCaseStudy() {
 
       {/* Section 5: Interactive Screen Showcase */}
       <section id="kph-screens" className="kph-section">
-        <div className="kph-container">
+        <div className="container-fluid px-5">
           <div className="kph-section__head">
             <div className="kph-kicker">04 / INTERACTIVE FLOW SHOWCASE</div>
             <h2>Explore Key Product Modules</h2>
@@ -1166,7 +1166,7 @@ export default function KPHHealthcareCaseStudy() {
       </section>
 
       {/* Footer */}
-      <footer className="kph-container kph-footer">
+      <footer className="container-fluid px-5 kph-footer">
         <div>
           <strong>KPH Healthcare Services</strong> • Enterprise UI/UX Case Study
         </div>

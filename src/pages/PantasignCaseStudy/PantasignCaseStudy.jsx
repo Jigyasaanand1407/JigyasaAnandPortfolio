@@ -1,5 +1,9 @@
 import React from 'react';
 import CaseStudyLayout from '../CaseStudyLayout/CaseStudyLayout';
+import ps1 from '../../assets/ps-1.svg'
+import ps2 from '../../assets/ps-2.svg'
+import ps3 from '../../assets/ps-3.svg'
+import ps4 from '../../assets/ps-4.svg'
 
 const PANTASIGN_DATA = {
   theme: 'pantasign',
@@ -61,13 +65,13 @@ const PANTASIGN_DATA = {
         title: 'Step 1: Applicant Configuration, PAN Verification & Live Summary',
         notes:
           'Combined visual applicant-type cards (Individual, Organization, Document Signer, Existing KYC) with inline PAN/DOB verification badges, a transparent discount/GST Payment Summary card, and an explanatory PAN requirement modal.',
-        image: null,
+        image: ps1,
       },
       {
         title: 'Step 2 & 3: Multilingual Video KYC & eKYC PIN Sign-Off',
         notes:
           'Added "Upload Later?" and "Record Later?" toggles, a live webcam preview with an on-screen script switcher (English, Hindi, Punjabi, Marathi, Gujarati), and a Section 71 IT Act legal preview before final submission.',
-        image: null,
+        image: ps2,
       },
     ],
     usabilityFindings: [
@@ -95,13 +99,13 @@ const PANTASIGN_DATA = {
         title: '3-Step Paperless DSC Wizard & Post-Order Action Hub',
         description:
           'Features OTP + Captcha login, real-time PAN verification checkmarks, sticky Razorpay pricing breakdown (₹4,000 after 20% discount), multilingual video KYC, and an actionable Order Confirmed dashboard.',
-        image: null,
+        image: ps3,
       },
       {
         title: 'Support Operations, Paytm Ledger & Ticket Management',
         description:
           'Equips support staff with multi-parameter application/KYC search tables, date-filtered Paytm transaction reconciliation, ticket status counters, and self-service profile/password management.',
-        image: null,
+        image: ps4,
       },
     ],
     accessibility: [

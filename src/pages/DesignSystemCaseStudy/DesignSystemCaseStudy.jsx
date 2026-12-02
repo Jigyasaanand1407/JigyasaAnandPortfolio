@@ -119,7 +119,7 @@ export default function DesignSystemCaseStudy() {
     <div className="pl-ds-root">
       {/* Section 1: Hero & Interactive Figma File Preview */}
       <section className="pl-hero">
-        <div className="pl-container pl-hero__grid">
+        <div className="container-fluid px-5 pl-hero__grid">
           <div>
             <div className="pl-hero__badge">
               <Layers size={14} />
@@ -308,7 +308,7 @@ export default function DesignSystemCaseStudy() {
 
       {/* Section 2: How the Library is Structured */}
       <section className="pl-section">
-        <div className="pl-container">
+        <div className="container-fluid px-5">
           <div className="pl-section__head">
             <div className="pl-kicker">01 / LIBRARY ARCHITECTURE</div>
             <h2>How "Components Library - Platforms Code" is Engineered</h2>
@@ -376,7 +376,7 @@ export default function DesignSystemCaseStudy() {
 
       {/* Section 3: Complete Component Inventory */}
       <section className="pl-section">
-        <div className="pl-container">
+        <div className="container-fluid px-5">
           <div className="pl-section__head">
             <div className="pl-kicker">02 / SYSTEM COVERAGE</div>
             <h2>19 Core Component Families in the Library</h2>
@@ -402,7 +402,7 @@ export default function DesignSystemCaseStudy() {
 
       {/* Section 4: Interactive Button Matrix & Spec Workbench */}
       <section className="pl-section">
-        <div className="pl-container">
+        <div className="container-fluid px-5">
           <div className="pl-section__head">
             <div className="pl-kicker">03 / INTERACTIVE SPEC WORKBENCH</div>
             <h2>Test the Buttons Matrix & Component Tokens</h2>
@@ -691,7 +691,7 @@ export default function DesignSystemCaseStudy() {
       </section>
 
       {/* Footer */}
-      <footer className="pl-container pl-footer">
+      <footer className="container-fluid px-5 pl-footer">
         <div>
           <strong>Components Library — Platforms Code</strong> • Multi-Project Figma Design System
         </div>

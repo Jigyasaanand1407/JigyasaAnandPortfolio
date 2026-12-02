@@ -5,10 +5,10 @@ import './CaseStudyLayout.scss';
 
 export default function CaseStudyLayout({ data }) {
   return (
-    <article className={`kph-case-study container theme-${data.theme}`}>
+    <article className={`kph-case-study container-fluid px-5 theme-${data.theme}`}>
       {/* Top Breadcrumb / Back Navigation */}
       <div className="kph-topbar">
-        <div className="kph-container kph-topbar__inner px-0">
+        <div className="kph-container kph-topbar__inner px-0 mx-0">
           <span className="kph-topbar__tag">{data.category}</span>
         </div>
       </div>

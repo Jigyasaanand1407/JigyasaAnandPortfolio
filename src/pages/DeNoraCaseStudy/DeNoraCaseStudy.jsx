@@ -1,5 +1,9 @@
 import React from 'react';
 import CaseStudyLayout from '../CaseStudyLayout/CaseStudyLayout';
+import dn1 from '../../assets/dn-1.svg'
+import dn2 from '../../assets/dn-2.svg'
+import dn3 from '../../assets/dn-3.svg'
+import dn4 from '../../assets/dn-4.svg'
 
 const DE_NORA_DATA = {
   theme: 'denora',
@@ -61,13 +65,13 @@ const DE_NORA_DATA = {
         title: 'Live Coating Oven Data & Time-Temperature Graph',
         notes:
           'Paired a Current vs. Historic run selector with live multi-channel sensor telemetry, batch/zone setpoints, violation tables, and an interactive zoomable Time-Temperature curve.',
-        image: null,
+        image: dn1,
       },
       {
         title: 'Combined Prod. Orders & Side A/B X-Ray Matrix',
         notes:
           'Designed a high-density inspection view linking SAP material specs, partial statuses (Overcheck/ROI), and a dual-sided X-ray table highlighting %LOS and ITP-058 pass/fail flags.',
-        image: null,
+        image: dn2,
       },
     ],
     usabilityFindings: [
@@ -95,13 +99,13 @@ const DE_NORA_DATA = {
         title: 'Multi-Test QA Dashboard & Frequency Distribution',
         description:
           'Displays Production Order partial details alongside interactive test cards, thickness histogram charts, SEP amperage tables, and Accept/Reject Partial approval modals.',
-        image: null,
+        image: dn3,
       },
       {
         title: 'CADS Lookup, Master Standards & Module RBAC',
         description:
           'Connects SQL–SAP–GSM coating specifications (gain rates, bake ranges, ITP standards) with role-based module permissions (Coating, QA, Master, User, Oven).',
-        image: null,
+        image: dn4,
       },
     ],
     accessibility: [

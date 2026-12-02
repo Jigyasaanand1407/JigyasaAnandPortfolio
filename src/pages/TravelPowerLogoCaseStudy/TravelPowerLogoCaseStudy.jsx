@@ -1,5 +1,9 @@
 import React from 'react';
 import CaseStudyLayout from '../CaseStudyLayout/CaseStudyLayout';
+import tpl1 from '../../assets/tp-logo-1.svg'
+import tpl2 from '../../assets/tp-logo-2.svg'
+import tpl3 from '../../assets/tp-logo-3.svg'
+import tpl4 from '../../assets/tp-logo-4.svg'
 
 const TRAVEL_POWER_LOGO_DATA = {
   theme: 'travelpower',
@@ -61,13 +65,13 @@ const TRAVEL_POWER_LOGO_DATA = {
         title: 'Triple-Metaphor Symbol Construction (Pin + Fist + Bolt)',
         notes:
           'Framed an upward-raised fist inside a bold cobalt-blue map pin, seamlessly carving a vibrant orange lightning bolt into the thumb and index-finger contour so negative space forms the hand geometry.',
-        image: null, // Import and pass your Logo-SVG 1.png here
+        image: tpl1, // Import and pass your Logo-SVG 1.png here
       },
       {
         title: 'Horizontal Lockup & Typographic Hierarchy',
         notes:
           'Paired the standalone pin emblem with a bold, geometric sans-serif "TRAVEL POWER" wordmark, separated by a crisp hairline rule above wide-tracked "POWER IN YOUR HANDS" tagline typography.',
-        image: null,
+        image: tpl2,
       },
     ],
     usabilityFindings: [
@@ -95,13 +99,13 @@ const TRAVEL_POWER_LOGO_DATA = {
         title: 'Primary Horizontal Lockup & Standalone App Badge',
         description:
           'Features the cobalt-blue and orange pin-fist emblem alongside the high-contrast black wordmark and tracked tagline for light surfaces, plus a standalone badge variant for mobile splash screens.',
-        image: null, // Import and pass Logo-SVG 1.png here
+        image: tpl3, // Import and pass Logo-SVG 1.png here
       },
       {
         title: 'Brand Color & UI System Translation',
         description:
           'Translates the logo’s Cobalt Blue (#1952D1) into primary UI actions/category icons and Energy Orange (#F58220) into key highlights and onboarding illustrations across the 33-screen app.',
-        image: null,
+        image: tpl4,
       },
     ],
     accessibility: [

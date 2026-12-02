@@ -185,7 +185,7 @@ const CaseStudyPage = () => {
   return (
     <div className="case-study-page">
       <Suspense
-        fallback={<div className="container py-5">Loading case study...</div>}
+        fallback={<div className="container py-5 my-5 fs-100">Loading case study...</div>}
       >
         <ProjectComponent title={project.title} />
       </Suspense>

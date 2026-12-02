@@ -29,7 +29,7 @@ const ProjectDataAboutCardComponent = () => {
   }, []);
   // Loading state
   if (loading) {
-    return <p>Loading projects...</p>;
+    return <p className="py-5 my-5">Loading projects...</p>;
   }
 
   // Error state
